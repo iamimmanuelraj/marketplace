@@ -2,6 +2,14 @@
   "name": "presence",
   "releases": [
     {
+      "version": "16.1.0",
+      "branch": "version-16",
+      "commit": "c4e234d5310351fe0f6e05413252de8664a00b1c",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "16.0.0",
       "branch": "version-16",
       "commit": "0f691b1ab2cfd56b1003e59a86b0785cfd8926fe",
